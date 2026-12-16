@@ -1,6 +1,6 @@
 {
-    "name": "HID Keyboard",
-    "vendorId": "0x4C4B",
+    "name": "keeb K1",
+    "vendorId": "0x4c4b",
     "productId": "0x4643",
     "lighting": "none",
     "matrix": {
